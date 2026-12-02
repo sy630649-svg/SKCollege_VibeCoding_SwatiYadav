@@ -1,136 +1,140 @@
-# My Web Development Projects
+# StudyBuddy and QuizCraft
 
-This repository contains the two projects I developed for the AI Product Builder Bootcamp competition.
+Welcome to my project repository! This repository includes two web applications that I worked on as part of the AI Product Builder Bootcamp.
 
-The projects are StudyBuddy and QuizCraft. I created these projects to make studying and practising different subjects easier through web applications.
+Both projects focus on student learning, but each has a different purpose. StudyBuddy helps with study planning, while QuizCraft provides an interactive way to practise through quizzes.
 
-**Name:** Swati Yadav  
-**Course:** SY B.Sc. Computer Science  
-**College:** S. K. College of Science & Commerce
+### Student Information
+- **Student:** Swati Yadav
+- **Class:** SY B.Sc. Computer Science
+- **College:** S. K. College of Science & Commerce
 
 ---
 
-## 1. StudyBuddy – Smart Revision Planner
+# Project 01 – StudyBuddy
+### Smart Revision Planner
 
-StudyBuddy is a website designed to help students organise their studies and manage their revision. It provides a simple way to plan study activities and keep track of learning tasks.
+Preparing for exams becomes easier when study activities are organised properly. StudyBuddy is designed to help students plan their revision and keep their study tasks organised.
 
-### Main Features
-- Organise study activities.
-- Plan revision schedules.
-- Manage study tasks.
-- Simple and user-friendly interface.
+**What the website offers:**
+- A place to organise study activities.
+- Revision planning.
+- Study task management.
+- A simple interface for students.
 
-**Live Website:**  
+**Try the project:**  
 https://studybuddy-0za4.onrender.com
 
 ---
 
-## 2. QuizCraft – Interactive Quiz Application
+# Project 02 – QuizCraft
+### Interactive Quiz and Practice Application
 
-QuizCraft is a web application where users can practise their knowledge through interactive quizzes.
+QuizCraft is developed to make practising questions more engaging. It allows users to test their knowledge through quizzes and practise different topics.
 
-The main idea behind this project is to make learning more interesting by allowing students to answer questions and practise different topics.
+**Main highlights:**
+- Interactive question-and-answer experience.
+- Quiz-based learning.
+- Opportunity to practise different topics.
+- Easy-to-understand interface.
 
-### Main Features
-- Interactive quizzes.
-- Answer questions and practise topics.
-- Simple quiz interface.
-- Easy-to-use design.
-
-**Live Website:**  
+**Try the project:**  
 https://quizcraft-79tf.onrender.com
 
 ---
 
-## Technologies Used
+## Development Tools
 
-- HTML
-- CSS
-- JavaScript
-- Browser Local Storage
-- Git and GitHub
-- Render
+The following technologies and tools were used in the projects:
 
-## AI Tools Used
+- HTML – Page structure
+- CSS – Styling and layout
+- JavaScript – Website functionality
+- Browser Local Storage – Local data storage
+- GitHub – Code repository
+- Render – Website hosting
 
-**ChatGPT** – Used for project planning, coding assistance, understanding errors, debugging and improving the websites.
+## How AI Assisted in Development
 
-## AI Prompts and Development Process
+I used ChatGPT as a development assistant during the project work. It helped me understand implementation ideas, improve code and work through errors.
 
-I used AI assistance during different stages of developing the projects. The following are representative prompts describing the tasks.
+### Examples of AI Prompts
 
-### 1. StudyBuddy Project Planning
+These are representative examples of the development tasks, not necessarily the exact original prompts.
 
-**Prompt:**  
-"Help me plan a website called StudyBuddy that helps students organise their studies and prepare revision schedules. Suggest useful features and a simple website structure."
+**1. Planning StudyBuddy**
 
-**Purpose:** To plan the project and decide its main features.
+"Suggest a website structure for a student revision planner. Include useful sections that can help students organise their daily study activities."
 
-### 2. StudyBuddy Website Design
+*Use: Helped with planning the StudyBuddy structure.*
 
-**Prompt:**  
-"Help me create a clean and student-friendly design for a study planner website. Make the layout simple and easy to navigate."
+**2. Improving the StudyBuddy Interface**
 
-**Purpose:** To improve the website layout and user experience.
+"Suggest ways to make a study planner website look organised, clean and comfortable for students to use."
 
-### 3. StudyBuddy Functionality
+*Use: Helped guide the interface design.*
 
-**Prompt:**  
-"Help me add features to manage study tasks and revision activities using HTML, CSS and JavaScript."
+**3. Adding Study Features**
 
-**Purpose:** To develop the main study planning features.
+"Help me use JavaScript to manage study tasks and make the planner more interactive."
 
-### 4. QuizCraft Development
+*Use: Assisted with the implementation of study-related functionality.*
 
-**Prompt:**  
-"Help me create an interactive quiz application called QuizCraft where users can answer questions and practise different topics."
+**4. Building QuizCraft**
 
-**Purpose:** To plan and develop the quiz application.
+"I want to build a quiz practice website. Suggest how to organise questions, answer options and quiz interactions using JavaScript."
 
-### 5. Debugging and Improvements
+*Use: Helped plan the quiz functionality.*
 
-**Prompt:**  
-"Check my website code for errors and help me improve its functionality and make the design work properly on different screen sizes."
+**5. Finding and Fixing Errors**
 
-**Purpose:** To identify errors and improve the final websites.
+"Help me understand the errors in my JavaScript code and suggest corrections without changing the existing project structure unnecessarily."
+
+*Use: Assisted with debugging and code improvements.*
 
 ---
 
-## Testing
+## Testing and Review
 
-After developing the projects, I checked both deployed websites to make sure they opened properly and reviewed their main features and user interfaces.
+I reviewed both applications after deployment to check their appearance and basic functionality.
 
-## Project Screenshots
+The live versions can be accessed through the links provided above.
 
-Screenshots of StudyBuddy and QuizCraft will be added here.
+## Screenshots
 
-## Demo Video
+Screenshots of the two applications will be included in this section.
 
-**Demo Video Link:** To be added.
+## Project Demo
 
-The demo video will show both projects, their features and the development process.
+A demonstration video covering both applications and their working process will be added here.
 
-## Project Structure
+**Video Link:** To be added.
+
+---
+
+## Repository Organisation
 
 ```text
 SKCollege_VibeCoding_SwatiYadav/
 │
 ├── StudyBuddy/
+│   └── Project files
 │
 ├── QuizCraft/
+│   └── Project files
 │
 └── README.md
 ```
 
-## Live Project Links
-
-| Project | Website |
-|---|---|
-| StudyBuddy | https://studybuddy-0za4.onrender.com |
-| QuizCraft | https://quizcraft-79tf.onrender.com |
-
 ---
 
-**Developed by Swati Yadav**  
+### Project Links
+
+| Application | Status |
+|---|---|
+| StudyBuddy | Deployed |
+| QuizCraft | Deployed |
+
+**Created by Swati Yadav**  
 S. K. College of Science & Commerce  
 AI Product Builder Bootcamp
