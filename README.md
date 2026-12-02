@@ -74,6 +74,11 @@ The following prompts represent the main instructions used while developing the 
 
 The applications were checked for their main features, navigation and user interactions. Changes were made wherever issues were found during testing.
 
+## Live Project Links
+
+- **StudyBuddy:** https://studybuddy-0za4.onrender.com
+- **QuizCraft:** https://quizcraft-79tf.onrender.com
+
 ## Demo Video
 
 Google Drive Link: To be added after uploading the final demonstration video.
