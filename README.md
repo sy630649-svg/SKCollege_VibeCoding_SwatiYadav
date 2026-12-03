@@ -100,15 +100,11 @@ I reviewed both applications after deployment to check their appearance and basi
 
 The live versions can be accessed through the links provided above.
 
-## Screenshots
-
-Screenshots of the two applications will be included in this section.
-
 ## Project Demo
 
 A demonstration video covering both applications and their working process will be added here.
 
-**Video Link:** To be added.
+**Video Link:** https://drive.google.com/file/d/11efK41buQspEgygNj60z1g31-_W0nuWh/view?usp=sharing
 
 ---
 
